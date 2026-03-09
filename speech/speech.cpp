@@ -25,7 +25,7 @@ public:
 	}
 };
 
-int main() {
+int main() { // Example usage of the classes
 	COutStream cout_stream;
 	FileStream file_stream;
 	OStream* stream = &cout_stream;
